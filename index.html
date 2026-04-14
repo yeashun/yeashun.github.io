@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shun Ye | GitHub Portfolio</title>
+    <meta
+      name="description"
+      content="Shun Ye 的 GitHub 个人介绍页，聚焦 Communication Engineering、AI Vision、Speech Processing 与 Deep Learning。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="bg-orb bg-orb-a" aria-hidden="true"></div>
+      <div class="bg-orb bg-orb-b" aria-hidden="true"></div>
+      <div class="bg-grid" aria-hidden="true"></div>
+
+      <header class="site-header">
+        <a class="brand" href="#top">yeashun</a>
+        <nav class="site-nav" aria-label="主导航">
+          <a href="#about">About</a>
+          <a href="#focus">Focus</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Journey</a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero section reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">GitHub Personal Page</p>
+            <h1>
+              Shun Ye
+              <span>Communication Engineering × AI Vision</span>
+            </h1>
+            <p class="hero-text">
+              我是一名研究生，关注通信工程、AI 视觉、语音信号处理与深度学习实践。
+              这个页面整理了我的方向、项目和持续学习的轨迹。
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="https://github.com/yeashun" target="_blank" rel="noreferrer">
+                Visit GitHub
+              </a>
+              <a class="button button-secondary" href="#projects">Explore Projects</a>
+            </div>
+
+            <dl class="stats-grid" aria-label="概览信息">
+              <div class="stat-card">
+                <dt>Public Repos</dt>
+                <dd>7</dd>
+              </div>
+              <div class="stat-card">
+                <dt>Research Themes</dt>
+                <dd>Vision / Speech / DL</dd>
+              </div>
+              <div class="stat-card">
+                <dt>Profile Since</dt>
+                <dd>2023</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside class="profile-panel reveal">
+            <div class="avatar-ring">
+              <img
+                src="https://avatars.githubusercontent.com/u/140935449?v=4"
+                alt="Shun Ye GitHub Avatar"
+              />
+            </div>
+            <div class="profile-meta">
+              <p class="profile-name">Shun Ye</p>
+              <p class="profile-id">@yeashun</p>
+            </div>
+            <ul class="profile-list">
+              <li>
+                <span>Bio</span>
+                <strong>Postgraduate | Communication Engineering &amp; AI Vision</strong>
+              </li>
+              <li>
+                <span>Affiliation</span>
+                <strong>Shenzhen University; Yangtze University</strong>
+              </li>
+              <li>
+                <span>Home</span>
+                <strong><a href="https://github.com/yeashun" target="_blank" rel="noreferrer">github.com/yeashun</a></strong>
+              </li>
+            </ul>
+          </aside>
+        </section>
+
+        <section class="section reveal" id="about">
+          <div class="section-heading">
+            <p class="eyebrow">About</p>
+            <h2>把学术兴趣和实际代码项目连接起来</h2>
+          </div>
+
+          <div class="about-grid">
+            <article class="glass-card about-card">
+              <p>
+                我的 GitHub 以课程设计、算法练习和 AI 方向实验为主，主题集中在
+                <strong>计算机视觉</strong>、
+                <strong>语音处理</strong>、
+                <strong>深度学习框架学习</strong>
+                和与工程实现相关的小项目。
+              </p>
+            </article>
+            <article class="glass-card quote-card">
+              <p>
+                “从信号到视觉，从课程项目到可运行代码，持续把研究兴趣落到具体实现里。”
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="focus">
+          <div class="section-heading">
+            <p class="eyebrow">Focus</p>
+            <h2>当前主页想表达的三个方向</h2>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <span class="focus-index">01</span>
+              <h3>AI Vision</h3>
+              <p>从人脸检测识别到更广义的视觉任务，我在用项目不断加深对视觉模型与实现细节的理解。</p>
+            </article>
+            <article class="focus-card">
+              <span class="focus-index">02</span>
+              <h3>Speech &amp; Signal</h3>
+              <p>通信工程和数字语音处理构成了我的学科背景，也影响了我看待模型、数据和系统的方式。</p>
+            </article>
+            <article class="focus-card">
+              <span class="focus-index">03</span>
+              <h3>Learning by Building</h3>
+              <p>无论是 PyTorch 学习仓库、算法笔记还是机器人小项目，我更习惯在动手中建立知识结构。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section reveal" id="projects">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>代表性项目</h2>
+          </div>
+
+          <div class="project-grid" id="project-grid"></div>
+        </section>
+
+        <section class="section reveal" id="journey">
+          <div class="section-heading">
+            <p class="eyebrow">Journey</p>
+            <h2>从 GitHub 时间线里抽出来的成长轨迹</h2>
+          </div>
+
+          <div class="timeline">
+            <article class="timeline-item">
+              <span class="timeline-year">2023</span>
+              <div>
+                <h3>开始建立公开代码档案</h3>
+                <p>GitHub 账户创建，逐步把课程、练习和实验项目放到公开仓库中。</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-year">2025</span>
+              <div>
+                <h3>聚焦视觉与语音相关项目</h3>
+                <p>发布了 Face Detection、Digital Speech 等更能代表研究兴趣的项目内容。</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-year">2026</span>
+              <div>
+                <h3>继续系统化学习深度学习</h3>
+                <p>围绕 PyTorch 学习仓库、Profile 页面与项目整理，形成更清晰的个人展示入口。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer reveal">
+        <div>
+          <p class="footer-title">Let’s connect through code.</p>
+          <p class="footer-text">
+            如果你想把它发布成 GitHub 主页仓库，推荐使用
+            <code>yeashun.github.io</code>
+            这个仓库名。
+          </p>
+        </div>
+        <a class="footer-link" href="https://github.com/yeashun" target="_blank" rel="noreferrer">
+          Open GitHub Profile
+        </a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

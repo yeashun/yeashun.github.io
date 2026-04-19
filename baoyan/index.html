@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>研途坐标 | 保研定位系统原型</title>
+  <meta name="description" content="保研定位系统原型页面，填写更完整的背景信息后，实时生成冲稳保建议、主投路径与行动方案。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark">研</span>
+        <span class="brand-text">
+          <strong>研途坐标</strong>
+          <small>保研定位系统原型</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <span class="header-pill">实时分析引擎</span>
+        <a class="header-cta" href="#simulator">进入定位系统</a>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-decoration hero-decoration-left" aria-hidden="true"></div>
+        <div class="hero-decoration hero-decoration-right" aria-hidden="true"></div>
+
+        <p class="eyebrow">2026 保研定位系统</p>
+        <h1>一页看清你的保研区间</h1>
+        <p class="hero-text">
+          从院校背景、排名、英语、科研、面试基础到材料成熟度，系统会在你每一次选择后即时刷新结果，
+          直接给出冲刺、稳妥、保底与下一步补强方向。
+        </p>
+
+        <div class="hero-stats" aria-label="系统特点">
+          <article class="stat-card">
+            <strong>18 项</strong>
+            <span>画像维度</span>
+          </article>
+          <article class="stat-card">
+            <strong>实时</strong>
+            <span>自动更新结果</span>
+          </article>
+          <article class="stat-card">
+            <strong>冲稳保</strong>
+            <span>三档建议输出</span>
+          </article>
+        </div>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#simulator">开始定位</a>
+          <span class="hero-note">无需提交，选择后自动分析</span>
+        </div>
+      </section>
+
+      <section id="simulator" class="simulator-section">
+        <div class="workspace">
+          <form id="positioningForm" class="panel form-panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">背景输入</p>
+                <h2>填写你的保研画像</h2>
+              </div>
+              <div class="live-chip">
+                <span class="live-dot"></span>
+                <span>实时分析中</span>
+              </div>
+            </div>
+
+            <section class="form-section">
+              <div class="section-copy">
+                <h3>基础背景</h3>
+                <p>先判断你的院校层次、排名位置和目标竞争强度。</p>
+              </div>
+              <div class="field-grid">
+                <label class="field">
+                  <span>本科院校层次</span>
+                  <select name="schoolLevel">
+                    <option value="985">985</option>
+                    <option value="211" selected>211</option>
+                    <option value="doubleTop">双非强校 / 双非头部专业</option>
+                    <option value="double">普通双非</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>当前排名区间</span>
+                  <select name="rankLevel">
+                    <option value="top1">前 1%</option>
+                    <option value="top3">前 3%</option>
+                    <option value="top5" selected>前 5%</option>
+                    <option value="top10">前 10%</option>
+                    <option value="top15">前 15%</option>
+                    <option value="top20">前 20%</option>
+                    <option value="top30">前 30%</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>成绩趋势</span>
+                  <select name="gpaTrend">
+                    <option value="up">最近明显上升</option>
+                    <option value="stable" selected>整体稳定</option>
+                    <option value="down">有下滑风险</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>目标方向热度</span>
+                  <select name="disciplineHeat">
+                    <option value="ultra">顶流热门方向</option>
+                    <option value="hot" selected>热门方向</option>
+                    <option value="normal">常规方向</option>
+                    <option value="niche">相对细分 / 冷门方向</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>意向培养类型</span>
+                  <select name="goalType">
+                    <option value="academic" selected>学硕 / 学术导向</option>
+                    <option value="professional">专硕 / 应用导向</option>
+                    <option value="mixed">学硕专硕都接受</option>
+                    <option value="phd">可接受直博 / 强科研导向</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>目标地区竞争</span>
+                  <select name="regionPreference">
+                    <option value="core">北京 / 上海 / 顶流城市</option>
+                    <option value="east" selected>东部强校集中区</option>
+                    <option value="provincial">省会 / 区域核心城市</option>
+                    <option value="flexible">地区灵活，优先录取</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <div class="section-copy">
+                <h3>硬指标与面试底子</h3>
+                <p>这部分会明显影响你是否适合冲高，以及能不能扛住面试深问。</p>
+              </div>
+              <div class="field-grid">
+                <label class="field">
+                  <span>英语水平</span>
+                  <select name="englishLevel">
+                    <option value="cet4">仅四级 / 六级偏低</option>
+                    <option value="cet6_500" selected>六级 500 左右</option>
+                    <option value="cet6_550">六级 550+</option>
+                    <option value="ielts">雅思 6.5 / 托福 90+</option>
+                    <option value="excellent">六级 580+ / 雅思 7 / 托福 100+</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>专业基础 / 核心课底子</span>
+                  <select name="baseCourseLevel">
+                    <option value="weak">基础偏弱</option>
+                    <option value="medium" selected>基础尚可</option>
+                    <option value="good">基础较好</option>
+                    <option value="strong">基础很强，可扛深问</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>面试表达能力</span>
+                  <select name="interviewLevel">
+                    <option value="weak">紧张，表达不稳定</option>
+                    <option value="medium" selected>正常发挥</option>
+                    <option value="good">表达清楚，有条理</option>
+                    <option value="strong">叙事成熟，临场强</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>材料准备成熟度</span>
+                  <select name="materialReady">
+                    <option value="none">几乎没准备</option>
+                    <option value="basic" selected>只准备了一部分</option>
+                    <option value="most">大部分已有初稿</option>
+                    <option value="full">简历 / 文书 / 证明都较完整</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <div class="section-copy">
+                <h3>经历积累</h3>
+                <p>科研、项目、竞赛和实习会共同决定你的叙事厚度，而不是只靠单一亮点。</p>
+              </div>
+              <div class="field-grid">
+                <label class="field">
+                  <span>科研经历</span>
+                  <select name="researchLevel">
+                    <option value="none">几乎没有</option>
+                    <option value="course">课程作业 / 小实验</option>
+                    <option value="assist" selected>参与过老师项目 / 组会</option>
+                    <option value="main">有主导部分，能展开讲</option>
+                    <option value="strong">科研经历扎实，面试可深聊</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>论文 / 专利 / 产出</span>
+                  <select name="paperLevel">
+                    <option value="none" selected>暂无明确产出</option>
+                    <option value="draft">在投 / 在写 / 初步成果</option>
+                    <option value="patent">专利 / 软著 / 校级成果</option>
+                    <option value="core">核心 / 领域内较强成果</option>
+                    <option value="top">高质量论文 / 顶会顶刊 / 强专利</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>竞赛经历</span>
+                  <select name="competitionLevel">
+                    <option value="none">没有</option>
+                    <option value="campus">校级</option>
+                    <option value="provincial" selected>省级</option>
+                    <option value="national">国家级</option>
+                    <option value="top">国家级核心奖项</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>项目经历</span>
+                  <select name="projectLevel">
+                    <option value="none">没有</option>
+                    <option value="basic">有 1 段基础项目</option>
+                    <option value="solid" selected>有 2-3 段可讲项目</option>
+                    <option value="deep">有深度项目，可支撑追问</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>实习 / 落地经历</span>
+                  <select name="internshipLevel">
+                    <option value="none" selected>没有</option>
+                    <option value="short">短期实习 / 社会实践</option>
+                    <option value="relevant">相关实习 / 企业项目</option>
+                    <option value="strong">高匹配实习，能形成亮点</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>荣誉奖项</span>
+                  <select name="awardLevel">
+                    <option value="none">不突出</option>
+                    <option value="school" selected>校级奖学金 / 荣誉</option>
+                    <option value="provincial">省级荣誉</option>
+                    <option value="national">国家级荣誉</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <section class="form-section">
+              <div class="section-copy">
+                <h3>策略因素</h3>
+                <p>这些因素直接影响投递难度、可选路径和后续材料打法。</p>
+              </div>
+              <div class="field-grid">
+                <label class="field">
+                  <span>导师联系进度</span>
+                  <select name="mentorConnection">
+                    <option value="none" selected>还没开始</option>
+                    <option value="browse">已筛过导师名单</option>
+                    <option value="contact">联系过导师</option>
+                    <option value="positive">收到积极反馈 / 已建立联系</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>跨专业情况</span>
+                  <select name="crossMajor">
+                    <option value="no" selected>不跨专业</option>
+                    <option value="adjacent">相近专业切换</option>
+                    <option value="large">跨度较大</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>风险偏好</span>
+                  <select name="riskPreference">
+                    <option value="rush">更偏向冲高</option>
+                    <option value="balanced" selected>冲稳平衡</option>
+                    <option value="safe">更偏向稳录取</option>
+                  </select>
+                </label>
+
+                <label class="field">
+                  <span>当前主战阶段</span>
+                  <select name="campaignStage">
+                    <option value="early">前期摸排阶段</option>
+                    <option value="camp" selected>夏令营主准备期</option>
+                    <option value="pretuimian">预推免主准备期</option>
+                    <option value="final">正式推免冲刺期</option>
+                  </select>
+                </label>
+              </div>
+            </section>
+
+            <div class="panel-foot">
+              <p>系统会随你的选择实时刷新，无需额外提交。</p>
+              <button id="resetBtn" type="button" class="ghost-btn">恢复默认画像</button>
+            </div>
+          </form>
+
+          <aside id="resultCard" class="panel result-panel" data-band="a">
+            <div class="result-hero">
+              <div class="score-orbit" id="scoreOrbit">
+                <div class="score-inner">
+                  <small>竞争力指数</small>
+                  <strong id="scoreValue">78</strong>
+                  <span id="bandLabel">A 档</span>
+                </div>
+              </div>
+
+              <div class="result-head">
+                <p class="eyebrow">定位结果</p>
+                <h2 id="resultTitle">中上竞争型选手</h2>
+                <p id="resultSummary" class="result-summary">你的整体画像具备较强竞争力，适合优先冲夏令营和中上层项目，同时把材料深度和叙事完整度继续往上提。</p>
+                <div class="result-actions">
+                  <button id="copySummaryBtn" class="secondary-btn" type="button">复制定位摘要</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="metric-grid">
+              <article class="metric-card">
+                <div class="metric-head">
+                  <span>基础盘</span>
+                  <strong id="foundationValue">82</strong>
+                </div>
+                <div class="meter"><span id="foundationBar"></span></div>
+              </article>
+              <article class="metric-card">
+                <div class="metric-head">
+                  <span>硬指标</span>
+                  <strong id="hardValue">76</strong>
+                </div>
+                <div class="meter"><span id="hardBar"></span></div>
+              </article>
+              <article class="metric-card">
+                <div class="metric-head">
+                  <span>经历厚度</span>
+                  <strong id="experienceValue">74</strong>
+                </div>
+                <div class="meter"><span id="experienceBar"></span></div>
+              </article>
+              <article class="metric-card">
+                <div class="metric-head">
+                  <span>策略适配</span>
+                  <strong id="strategyValue">68</strong>
+                </div>
+                <div class="meter"><span id="strategyBar"></span></div>
+              </article>
+            </div>
+
+            <div class="route-card">
+              <h3>建议主投路径</h3>
+              <p id="routeText">夏令营主投，中上层项目优先，预推免作为补充主战场。</p>
+              <p id="styleText" class="route-sub">如果你想继续冲高，最需要拉开的不是投递数量，而是材料完成度、导师匹配度和面试表达质量。</p>
+            </div>
+
+            <div class="tag-row" id="profileTags" aria-label="画像标签"></div>
+
+            <div class="recommend-grid">
+              <article class="recommend-card">
+                <p>冲刺档</p>
+                <h4 id="sprintText">中坚 985 热门方向 / 强势夏令营项目</h4>
+              </article>
+              <article class="recommend-card">
+                <p>稳妥档</p>
+                <h4 id="steadyText">强 211 王牌专业 / 985 一般方向</h4>
+              </article>
+              <article class="recommend-card">
+                <p>保底档</p>
+                <h4 id="safeText">本校优势方向 / 区域强校 / 对口专硕</h4>
+              </article>
+            </div>
+
+            <div class="result-block">
+              <div class="block-head">
+                <h3>现在最该补的 3 件事</h3>
+                <small>按优先级排序</small>
+              </div>
+              <ul id="actionList" class="action-list"></ul>
+            </div>
+
+            <div class="result-block">
+              <div class="block-head">
+                <h3>当前主要风险</h3>
+              </div>
+              <p id="riskText" class="risk-text"></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
